@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    --card-clr: #d3b593;
+    --body-clr: #7e5a37;
+    --primary-clr: #472a0e;
+    --heading-clr: #472a0e;
+    --text-clr: #000000;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--body-clr);
+}
+
+.testimonials-section{
+    flex: 1;
+    width: 100%;
+    padding: 0 8% 2% 8%;
+}
+
+.section-header{
+    max-width: 700px;
+    text-align: center;
+    margin: 30px auto 20px;
+}
+
+.section-header h1{
+    font-size: 36px;
+    color: var(--primary-clr);
+}
+
+.testimonials-container{
+    position: relative;
+}
+
+.testimonial-card{
+    padding: 20px;
+    height: 100%;
+}
+
+.test-card-body{
+    background-color: var(--card-clr);
+    box-shadow: 2px 2px 20px rgba(0,0,0,0.12);
+    padding: 20px;
+    border-radius: 8px;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.quote{
+    display: flex;
+    align-items: center;
+}
+
+.quote i{
+    font-size: 45px;
+    color: var(--heading-clr);
+    margin-right: 20px;
+}
+
+.quote h2{
+    color: var(--heading-clr);
+}
+
+.test-card-body p{
+    margin: 10px 0;
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: justify;
+    color: var(--text-clr);
+    flex: 1;
+    overflow-y: auto;
+}
+
+.ratings{
+    margin-top: 15px;
+}
+
+.ratings i{
+    font-size: 17px;
+    color: var(--primary-clr);
+}
+
+.profile{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.profile-image{
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-right: 15px;
+}
+
+.profile-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-desc{
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-desc span:first-child{
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--primary-clr);
+}
+
+.profile-desc span:last-child{
+    font-size: 14px;
+    color: var(--text-clr);
+}
+
+.owl-nav{
+    position: absolute;
+    right: 20px;
+    bottom: -10px;
+}
+
+.owl-nav button{
+    border-radius: 50% !important;
+}
+
+.owl-nav i{
+    padding: 10px !important;
+    border-radius: 50%;
+    font-size: 18px !important;
+    background-color: var(--card-clr) !important;
+    color: var(--primary-clr);
+    transition: 0.3s;
+}
+
+.owl-nav i:hover{
+    background-color: var(--primary-clr) !important;
+    color: #fff;
+}
+
+.owl-dots{
+    margin-top: 20px;
+    text-align: center;
+}
+
+.owl-dot span{
+    background-color: var(--primary-clr) !important;
+}
+
+.owl-dot.active span{
+    background-color: var(--card-clr) !important;
+}
+
+@media (max-width: 768px){
+    .test-card-body{
+        min-height: 320px;
+    }
+}
+
+@media (max-width: 480px){
+    .test-card-body{
+        min-height: 340px;
+    }
+}.carousel { flex: 1; padding-top: 80px; }
+.carousel .testimonials-section { max-width: 1300px; margin: 0 auto; padding-bottom: 0; }
+.carousel > div > div { padding-top: 0 !important; }
+.review-list { display: flex; overflow: hidden; }
+.review-list .testimonial-card { flex: 0 0 calc(100% / 3); height: auto; display: flex; flex-direction: column; padding: 12px; }
+.quote h2 { font-size: 14px; }
+.quote i { font-size: 32px; }
+.dots { display: flex; justify-content: center; gap: 10px; padding: 10px 0 30px; }
+.dots button { width: 12px; height: 12px; border-radius: 50%; background: #472a0e; cursor: pointer; }
+.dots button.active { background: #d3b593; }
+@media (max-width: 991px) { .review-list .testimonial-card { flex-basis: 50%; } }
+@media (max-width: 650px) { .review-list .testimonial-card { flex-basis: 100%; } }
+
+
+/* equal-height cards that fit their reviews, one font size */
+.review-list { align-items: stretch; }
+.review-list .testimonial-card, .test-card-body { height: auto; min-height: 0; }
+.test-card-body { flex: 1; }
+.test-card-body p { flex: 1; overflow: visible; text-align: left; }
+.quote h2, .test-card-body p, .profile-desc span:first-child, .profile-desc span:last-child { font-size: 14px; line-height: 1.6; }
+.quote h2, .profile-desc span:first-child { font-weight: 600; }
+.test-card-body .quote, .test-card-body p, .ratings { margin-bottom: 0; }

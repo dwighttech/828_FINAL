@@ -1,0 +1,209 @@
+[
+ {
+  "name": "Americano",
+  "category": "Coffee",
+  "image": "americano.png",
+  "prices": {
+   "12oz": 128.0,
+   "16oz": 138.0
+  }
+ },
+ {
+  "name": "Café Latte",
+  "category": "Coffee",
+  "image": "cafe latte.png",
+  "prices": {
+   "12oz": 138.0,
+   "16oz": 148.0
+  }
+ },
+ {
+  "name": "White Mocha Latte",
+  "category": "Coffee",
+  "image": "white mocha latte.png",
+  "prices": {
+   "12oz": 148.0,
+   "16oz": 158.0
+  }
+ },
+ {
+  "name": "Spanish Latte",
+  "category": "Coffee",
+  "image": "spanish latte.png",
+  "prices": {
+   "12oz": 148.0,
+   "16oz": 158.0
+  }
+ },
+ {
+  "name": "Caramel Macchiato",
+  "category": "Coffee",
+  "image": "caramel macchiato.png",
+  "prices": {
+   "12oz": 148.0,
+   "16oz": 158.0
+  }
+ },
+ {
+  "name": "Salted Caramel Latte",
+  "category": "Coffee",
+  "image": "salted caramel.png",
+  "prices": {
+   "12oz": 148.0,
+   "16oz": 158.0
+  }
+ },
+ {
+  "name": "Java Chip",
+  "category": "Coffee",
+  "image": "java chip.png",
+  "prices": {
+   "12oz": 188.0,
+   "16oz": 198.0
+  }
+ },
+ {
+  "name": "Strawberry Lemonade",
+  "category": "Non-Coffee Drinks",
+  "image": "strawberry lemonade.png",
+  "prices": {
+   "12oz": 128.0,
+   "16oz": 138.0
+  }
+ },
+ {
+  "name": "Yakult & Lemon",
+  "category": "Non-Coffee Drinks",
+  "image": "yakult and lemon.png",
+  "prices": {
+   "12oz": 118.0,
+   "16oz": 128.0
+  }
+ },
+ {
+  "name": "Orange Passion Fruit",
+  "category": "Non-Coffee Drinks",
+  "image": "orange passion fruit.png",
+  "prices": {
+   "12oz": 148.0,
+   "16oz": 158.0
+  }
+ },
+ {
+  "name": "Matcha Latte",
+  "category": "Non-Coffee Drinks",
+  "image": "matcha latte.png",
+  "prices": {
+   "12oz": 148,
+   "16oz": 158
+  }
+ },
+ {
+  "name": "Iced Chocolate",
+  "category": "Non-Coffee Drinks",
+  "image": "iced chocolate.png",
+  "prices": {
+   "12oz": 148.0,
+   "16oz": 138.0
+  }
+ },
+ {
+  "name": "Chocolate Cream",
+  "category": "Non-Coffee Drinks",
+  "image": "chocolate cream.png",
+  "prices": {
+   "12oz": 158.0,
+   "16oz": 168.0
+  }
+ },
+ {
+  "name": "White Mocha Cream",
+  "category": "Coffee",
+  "image": "white mocha cream.png",
+  "prices": {
+   "12oz": 148,
+   "16oz": 158
+  }
+ },
+ {
+  "name": "Strawberry Oreo Cream",
+  "category": "Non-Coffee Drinks",
+  "image": "strawberry oreo cream.png",
+  "prices": {
+   "12oz": 168.0,
+   "16oz": 178.0
+  }
+ },
+ {
+  "name": "Blueberry Cheesecake",
+  "category": "Cakes",
+  "image": "blueberry cheesecake.png",
+  "prices": {
+   "slice": 218.0,
+   "whole": 1750.0
+  }
+ },
+ {
+  "name": "Blueberry Shortcake",
+  "category": "Cakes",
+  "image": "blueberry shortcake.png",
+  "prices": {
+   "slice": 188.0,
+   "whole": 1100.0
+  }
+ },
+ {
+  "name": "Burnt Cheesecake",
+  "category": "Cakes",
+  "image": "burnt cheesecake.png",
+  "prices": {
+   "slice": 218.0,
+   "whole": 1650.0
+  }
+ },
+ {
+  "name": "Burnt Pistachio Cheesecake",
+  "category": "Cakes",
+  "image": "burnt pistachio cheesecake.png",
+  "prices": {
+   "slice": 238.0,
+   "whole": 2100.0
+  }
+ },
+ {
+  "name": "Chocolate Decadent",
+  "category": "Cakes",
+  "image": "chocolate decadent.png",
+  "prices": {
+   "slice": 188.0,
+   "whole": 1250.0
+  }
+ },
+ {
+  "name": "Leche Flan Cheesecake",
+  "category": "Cakes",
+  "image": "leche flan cheesecake.png",
+  "prices": {
+   "slice": 238.0,
+   "whole": 1850.0
+  }
+ },
+ {
+  "name": "Mocha Cake",
+  "category": "Cakes",
+  "image": "mocha cake.png",
+  "prices": {
+   "slice": 120,
+   "whole": 800
+  }
+ },
+ {
+  "name": "Hazelnut",
+  "category": "Coffee",
+  "image": "hazelnut.png",
+  "prices": {
+   "12oz": 148,
+   "16oz": 158
+  }
+ }
+]

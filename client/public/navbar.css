@@ -1,0 +1,108 @@
+html {
+  box-sizing: border-box;
+  font-size: 62.5%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    overflow-x: hidden;
+}
+
+* {
+    outline: none; border:none;
+    text-decoration: none;
+    transition: .2s linear;
+}
+
+header{
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    background: #d3b593;
+    padding: 2rem 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+}
+
+header .logo{
+    font-size: 3rem;
+    color: #000000;
+    font-weight: bolder;
+}
+
+header .logo span{
+    color: #000000;
+}
+
+header .navbar a{
+    font-size: 2rem;
+    padding: 0 1.5rem;
+    color: #000000;
+}
+
+header .navbar a:hover{
+    color: #7e5a37;
+}
+
+header .icons a{
+    font-size: 2.5rem;
+    color: #000000;
+    margin-left: 1.5rem;
+}
+
+header .icons a:hover{
+    color: #7e5a37;
+}
+
+header #toggler{
+    display:none;
+}
+
+header .fa-bars{
+    font-size: 3rem;
+    color: #000000;
+    border-radius: .5rem;
+    cursor: pointer;
+    border: .1rem solid rgba(0,0,0,.3);
+    display: none;
+}
+
+/* Responsive navbar */
+@media (max-width:768px){
+    header .fa-bars{
+        display: block;
+    }
+    header .navbar{
+        position: absolute;
+        top: 100%; left:0; right: 0;
+        background: #d3b593;
+        border-top: .1rem solid rgba(0,0,0,.1);
+        clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+    }
+    header #toggler:checked ~ .navbar{
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+    header .navbar a{
+        margin: 1.5rem;
+        padding: 1.5rem;
+        background: #7e5a37;
+        border: 1rem solid rgba(0,0,0,.1);
+        display: block;
+    }
+}
+
+@media (max-width:991px) {
+    header{
+        padding: 2rem;
+    }
+}
+
+@media (max-width:450px) {
+    header{
+        padding: 2rem;
+    }
+}
+/* Keeps the header identical on every page */
+header, header * { font-family: 'Poppins', sans-serif; box-sizing: border-box; margin: 0; line-height: 1.5; }
+header .icons a { position: relative; }
+header .cart-count { position: absolute; top: -.6rem; right: -1rem; min-width: 1.8rem; border-radius: 1rem; background: #7e5a37; color: #fff; font-size: 1.1rem; text-align: center; }

@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+html {
+  box-sizing: border-box;
+  font-size: 62.5%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    overflow-x: hidden;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #7e5a37;
+  padding-top: 80px;
+}
+
+section {
+  position: relative;
+  z-index: 3;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.container {
+  max-width: 1080px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.section-header {
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.section-header h2 {
+  color: #FFF;
+  font-weight: bold;
+  font-size: 3em;
+  margin-bottom: 20px;
+}
+
+.section-header p {
+  color: #FFF;
+  font-size: 1.6rem;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.contact-info {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.contact-info-item {
+    display: flex;
+    flex-direction: row;  /* Keep icon and content side by side */
+    align-items: flex-start;
+    flex: 1;
+    min-width: 250px;
+    padding: 20px;
+    background-color: rgba(211, 181, 147, 0.2);  /* Optional: add background */
+    border-radius: 10px;
+}
+
+.contact-info-icon {
+    display: flex;
+    font-size: 30px;
+    height: 50px;
+    width: 50px;
+    background-color: #fff;
+    text-align: center;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;  /* Prevent icon from shrinking */
+}
+
+.contact-info-content {
+    margin-left: 20px;
+}
+
+.contact-info-content h4 {
+    color: #d3b593;
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+}
+
+.contact-info-content p {
+    color: #FFF;
+    font-size: 1.5rem;
+    margin: 5px 0;
+}
+
+@media (max-width: 991px) {
+    section {
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+    
+    .row {
+        flex-direction: column;
+    }
+    
+    .contact-info {
+        flex-direction: column;  /* Stack on mobile */
+        width: 100%;
+    }
+    
+    .contact-info-item {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    
+    .contact-form {
+        width: 100%;
+    }
+}
+.contact-link { color: inherit; text-decoration: none; }
+.contact-link:hover { text-decoration: underline; }
